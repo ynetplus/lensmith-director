@@ -1,0 +1,3 @@
+# GH-STD-1 (Keystone DEC-GROK-26): one owner team for every path.
+# @ynetplus/owners = khortalab + drewparkerd. Bots never act as either owner.
+* @ynetplus/owners
